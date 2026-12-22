@@ -88,9 +88,9 @@ class _OnboardingPageState extends State<OnboardingPage> {
                       shaderCallback: (bounds) => LinearGradient(
                         colors: [p.accent, p.secondaryAccent],
                       ).createShader(bounds),
-                      child: const Text(
+                      child: Text(
                         tr('أهلاً بيك في Yalla Da7', 'Welcome to Yalla Da7'),
-                        style: TextStyle(
+                        style: const TextStyle(
                           fontSize: 24,
                           fontWeight: FontWeight.w900,
                           color: Colors.white,
